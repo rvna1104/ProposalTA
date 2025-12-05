@@ -1,0 +1,365 @@
+% ============================================================================================
+% BAB III ANALISIS MASALAH
+% Pembagian subbab tidak rigid dan dapat bervariasi. Bab ini minimal berisi analisis kebutuhan
+% fungsional dan nonfungsional, analisis berbagai alternatif solusi yang dapat ditawarkan, dan
+% metode pemilihan solusi yang diusulkan.
+% ============================================================================================
+\chapter{ANALISIS MASALAH}
+\label{chap:analisis-masalah}
+Bab ini berisi penjelasan mengenai tahapan \textit{User Centered Design} dimulai dari perencanaan, penentuan konteks penggunaan, dan merumuskan kebutuhan pengguna.
+\section{Perencanaan Pengerjaan}
+Bagian ini merupakan langkah awal untuk mendapatkan data primer. Langkah ini dilakukan untuk menentukan informasi yang diperlukan, target responden, dan metode untuk mendapatkan informasi. Hasil dari \textit{data gathering} ini digunakan untuk memvalidasi hipotesa yang didapatkan dari penelitian, \textit{review} dari pengguna ataupun pengalaman pribadi.
+\subsection{\textit{User Research}}
+\textit{User research} sangat diperlukan untuk mengetahui desain yang telah dihasilkan telah menjawab kebutuhan pengguna sesungguhnya atau belum. Hal ini dilakukan untuk memperoleh pemahaman berbasis pengalaman nyata bukan hanya berdasarkan studi literatur pada tahap analisis sebelumnya. Adapun tujuan utama dilaksanakannya \textit{user research} adalah sebagai berikut.
+\begin {enumerate}[label=\textbf{\arabic*.}]
+\item \textbf{Melakukan konfirmasi kebutuhan, hambatan, dan pola penggunaan aplikasi}\\
+Dengan interaksi langsung dengan pengguna Lazada, penulis dapat memverifikasi apakah permasalahan seperti tampilan informasi yang terlalu padat di halaman utama, kesulitan memilah pesan pada fitur \textit{message}, dan keterbacaan pada halaman keranjang benar-benar terjadi dalam situasi penggunaan sehari-hari.
+
+\item \textbf{Menilai respon pengguna terhadap rancangan antarmuka yang diusulkan}\\
+Pengguna diminta memberikan tanggapan terhadap perubahan desain terkait keringkasan alur interaksi, 
+kenyamanan visual, dan kemudahan memahami informasi.
+
+\item \textbf{Menentukan aspek desain yang perlu diperbaiki}\\
+Masukan pengguna digunakan sebagai dasar revisi pada ukuran teks, struktur visual, dan penyederhanaan navigasi.
+\end{enumerate}
+
+\subsection{Identifikasi Demografi Pengguna}
+
+Penentuan demografi pengguna diperlukan agar proses evaluasi dilakukan terhadap individu yang mewakili 
+kebutuhan dan tantangan pengguna Lazada dalam kehidupan sehari-hari. Dengan pemetaan demografi, data yang diperoleh pada \textit{usability testing} akan menjadi lebih akurat dan dapat digunakan sebagai iterasi desain yang kuat. Rincian demografi yang menjadi sasaran pada evaluasi rancangan antarmuka adalah sebagai berikut.
+
+\begin {enumerate}[label=\textbf{\arabic*.}]
+\item \textbf{Frekuensi dan Pola Pembelian}\\
+Untuk memastikan evaluasi dilakukan terhadap kategori penggunaan aplikasi, sasaran pengguna dibedakan berdasarkan intensitas penggunaan aplikasi yaitu:
+\begin{enumerate}[a.]
+\item Pengguna dengan Frekuensi Belanja Tinggi\\
+Kelompok ini cenderung memahami perbedaan alur desain dengan cepat dan lebih mampu untuk mengidentifikasi apakah desain baru dapat mempercepat proses atau tidak. Pengguna pada kelompok ini cocok untuk melakukan pengujian terhadap efisiensi navigasi.
+\item Pengguna yang Berbelanja pada Waktu Tertentu\\
+Kelompok ini cenderung sensitif terhadap penempatan \textit{banner}, visual promo, dan kejernihan informasi harga sehingga cocok untuk pengujian penataan visual dan beban kognitif di halaman utama.
+\end{enumerate}
+
+\item \textbf{Motivasi dan Tujuan Penggunaan}\\
+Penggunaan \textit{e-commerce} terutama Lazada tentunya tidak hanya membeli barang tetapi juga memiliki tujuan penggunaan yang berbeda. Adanya perbedaan tujuan tersebut dapat digunakan sebagai evaluasi terhadap desain yang telah diusulkan.
+
+\begin{longtable}{|p{3cm}|p{4cm}|p{4cm}|}
+    \caption{Motivasi dan Tujuan Penggunaan Lazada}
+    \label{tbl:motivasi_pengguna}\\
+    \hline
+    \multicolumn{1}{|c|}{\textbf{Jenis Pengguna}} &
+    \multicolumn{1}{c|}{\textbf{Karakteristik}} &
+    \multicolumn{1}{c|}{\textbf{Relevansi Evaluasi}}\\
+    \endfirsthead
+
+    \multicolumn{3}{c}{\small Motivasi dan Tujuan Penggunaan Lazada (Lanjutan)}\\
+    
+    \hline
+    \multicolumn{1}{|c|}{\textbf{Jenis Pengguna}} &
+    \multicolumn{1}{c|}{\textbf{Karakteristik}} &
+    \multicolumn{1}{c|}{\textbf{Relevansi Evaluasi}} \\
+    \hline
+    \endhead
+    
+    \hline
+    \multicolumn{3}{r}{\small \textit{Bersambung ke halaman berikutnya}} \\
+    \hline
+    \endfoot
+    
+    \hline
+    \endlastfoot
+    \hline
+
+Pemburu promo dan \textit{flash sale} &
+Fokus pada tampilan halaman utama dan kecepatan navigasi. &
+Menilai penurunan \textit{information overload} pada halaman utama. \\ \hline
+
+Pengguna komparatif &
+Membandingkan harga dan ulasan produk. &
+Menilai kejelasan informasi dan keterbacaan. \\ \hline
+
+Pengguna \textit{search-first} &
+Mengetik nama produk langsung di kolom pencarian. &
+Menilai kejelasan dan aksesibilitas kolom pencarian. \\ \hline
+\end{longtable}
+
+\end{enumerate}
+
+\subsection{Metode \textit{Research}}
+Untuk menguji hipotesis yang diperoleh dari analisis data sekunder, pengerjaan tugas akhir ini menerapkan dua teknik pengumpulan data primer, yakni kuesioner dan wawancara mendalam. Kuesioner digunakan untuk mendapatkan gambaran kuantitatif mengenai pandangan, pengalaman, serta tingkat kepuasan pengguna mengenai aspek-aspek antarmuka Lazada yang dinilai memiliki masalah seperti banyaknya elemen di halaman utama, kejelasan informasi harga, atau pemisahan jenis pesan. Dengan mendistribusikan kuesioner kepada responden yang mencerminkan karakteristik pengguna aplikasi \textit{e-commerce}, hipotesis awal dapat diuji secara statistik untuk mengetahui apakah pola yang ditemukan dalam data sekunder juga dirasakan oleh pengguna yang sebenarnya.
+
+Di sisi lain, wawancara mendalam berfungsi untuk menggali informasi kualitatif yang tidak dapat diperoleh melalui kuesioner, terutama terkait dengan alasan di balik perilaku pengguna, hambatan yang mereka hadapi, serta harapan mereka terhadap perbaikan desain. Pendekatan ini memungkinkan untuk mendapatkan gambaran mengenai konteks dan pola pikir pengguna saat berinteraksi dengan antarmuka, sehingga hipotesis dapat diverifikasi bukan hanya berdasarkan frekuensi masalah yang muncul, tetapi juga melalui pemahaman yang lebih mendalam tentang penyebabnya. Penggabungan kedua metode ini memberikan verifikasi triangulatif yang lebih kuat, karena kuesioner menyuplai bukti kuantitatif sementara wawancara menawarkan penjelasan kualitatif yang memperkaya interpretasi hasil penelitian.
+
+\section{\textit{Context of Use}}
+Bagian ini berisi pendapat awal yang didapatkan dari data sekunder mencakup gambaran kondisi saat ini, karakteristik pengguna, dan permasalahan yang dihadapi oleh pengguna.
+\subsection{Gambaran Kondisi Saat Ini}
+Pada bab ini dilakukan analisis terhadap kondisi saat ini dari aplikasi Lazada terutama pada aspek antarmuka pengguna dan pengalaman pengguna. Analisis masalah difokuskan pada tampilan halaman utama (\textit{home page}), tata letak fitur pesan (\textit{message}), dan tampilan keranjang (\textit{cart}). Ketiga komponen memegang peran penting dalam memberikan pengalaman berbelanja yang lancar bagi pengguna. Sistem saat ini memiliki alur interaksi pengguna dengan antarmuka yang menghubungkan berbagai subsistem seperti notifikasi dan sistem \textit{checkout}. Lazada memiliki fitur yang cukup lengkap namun memiliki beberapa permasalahan yang muncul pada tata letak, kejelasan informasi, dan beban kognitif pengguna akibat elemen visual yang terlalu banyak atau ditampilkan secara bersamaan. Berikut merupakan analisis terhadap masing-masing bagian.
+
+\subsubsection{Identifikasi Tampilan Halaman Utama Aplikasi Lazada}
+Halaman utama pada aplikasi \textit{e-commerce} merupakan pusat navigasi dan etalase produk utama. Salah satu halaman utama yang dibahas yaitu tampilan \textit{home page} Lazada. Setiap pengguna membuka aplikasi akan langsung terlihat berbagai \textit{banner} promosi, \textit{flash sale}, kategori produk, dan iklan pihak ketiga. Desain ini bertujuan untuk menarik perhatian pengguna dan meningkatkan penjualan. Akan tetapi, apabila jumlah elemen visual pada halaman utama akan menimbulkan \textit{information overload}. Pengguna akan mengalami kesulitan dalam memfokuskan perhatian pada satu titik tertentu sehingga menguras waktu pengguna dalam mencari produk yang diinginkan. Selain itu, terdapat \textit{banner} promosi yang dapat bergeser secara otomatis yang dapat mengganggu kenyamanan visual sehingga membuat fitur lain seperti kolom pencarian dan kategori produk menjadi tidak menonjol. Hal ini menyebabkan penurunan efisiensi navigasi dan meningkatkan beban kognitif pengguna.
+
+\begin{figure}[H]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=0.35\textwidth]{image/homepage.jpg}
+	\caption{Tampilan \textit{Home Page} Lazada Saat Ini}
+	\label{gambar:homepage}
+\end{figure}
+
+\subsubsection{Identifikasi Tata Letak \textit{Message} pada Aplikasi Lazada}
+Tombol fitur message pada aplikasi Lazada terletak pada bagian tengah \textit{navigation bar}. Penempatan tombol tersebut membuat pengguna mengalami kesulitan dalam mengaksesnya karena pada umumnya \textit{navigation bar} berisi fitur-fitur penting. Selain itu, bagian \textit{chats} pada fitur \textit{message} menggabungkan jenis pesan promosi serta komunikasi langsung antara penjual dan pembeli. Fitur ini cukup membantu dalam menghubungkan penjual dan pembeli namun tata letak pesan yang kurang terorganisir membuat pengguna sulit membedakan jenis pesan yang diterima. Tidak adanya pemisahan yang jelas antara pesan mengenai percakapan antara penjual dan pembeli dengan pesan promosi membuat pengguna harus membaca satu per satu untuk menemukan informasi penting. Selain itu, sering terdapat penumpukan pesan dan tidak memiliki fitur untuk \textit{searching} ataupun \textit{filtering} membuat pengguna harus mencari pesan satu per satu dari atas ke bawah. 
+
+\begin{figure}[H]
+\centering
+\captionsetup{justification=centering}
+
+\begin{minipage}{0.45\textwidth}
+    \centering
+    \includegraphics[width=0.7\linewidth]{image/message1.jpg}
+    
+    (a)
+\end{minipage}
+\hfill
+\begin{minipage}{0.45\textwidth}
+    \centering
+    \includegraphics[width=0.7\linewidth]{image/message2.jpg}
+    
+    (b)
+\end{minipage}
+
+\caption{Tampilan \textit{Message} (a) dan \textit{Chats} (b) pada aplikasi Lazada}
+\label{gambar:message}
+\end{figure}
+
+\subsubsection{Identifikasi Tampilan Keranjang Aplikasi Lazada}
+Halaman keranjang berfungsi bagi pengguna untuk meninjau kembali produk sebelum melakukan pembayaran. Tampilan saat ini berisi daftar produk, lengkap dengan harga, jumlah, dan memiliki opsi untuk penghapusan produk. Permasalahan yang muncul adalah aspek desain visual dan keterbacaan antarmuka. Pertama, visualisasi objek produk masih kurang menonjol karena ukuran tombol yang relatif kecil. Akibatnya, pengguna kesulitan dalam mengidentifikasi produk dan melakukan navigasi. Kedua, ukuran tulisan yang digunakan pada halaman keranjang cenderung terlalu kecil terutama pada bagian nama produk, deskripsi singkat, dan keterangan harga. Hal ini menyebabkan pengguna kesusahan dalam membaca informasi dengan cepat khususnya bagi pengguna dengan tingkat penglihatan rendah. Selain itu, perbedaan kontras antara warna teks belum cukup kuat untuk memastikan keterbacaan informasi.  
+
+Lebih lanjut, terdapat kendala pada alur pemilihan alamat pengiriman. Pengguna tidak dapat mengubah alamat pengiriman langsung di halaman keranjang melainkan harus menekan tombol \textit{checkout} dan masuk ke halaman \textit{checkout} terlebih dahulu. Kondisi ini menyebabkan pengguna tidak dapat melihat estimasi harga total termasuk ongkos kirim sejak awal. Dengan demikian, proses pembelian menjadi lebih panjang dan kurang efisien karena pengguna harus melewati beberapa tahapan tambahan hanya untuk memverifikasi total biaya.
+
+\begin{figure}[H]
+\centering
+\captionsetup{justification=centering}
+
+\begin{minipage}{0.45\textwidth}
+    \centering
+    \includegraphics[width=0.7\linewidth]{image/cart1.jpg}
+    
+    (a)
+\end{minipage}
+\hfill
+\begin{minipage}{0.45\textwidth}
+    \centering
+    \includegraphics[width=0.7\linewidth]{image/cart2.jpg}
+    
+    (b)
+\end{minipage}
+
+\caption{Tampilan \textit{Cart} (a) dan Detail Harga (b) pada aplikasi Lazada}
+\label{gambar:cart}
+\end{figure}
+
+\subsection{Analisis Karakteristik Pengguna}
+Berdasarkan hasil kajian literatur dan asumsi awal yang disusun mengenai perilaku konsumen pada aplikasi \textit{e-commerce}, diperoleh beberapa karakteristik umum pengguna Lazada sebagai berikut.
+\begin{longtable}{|c| p{12cm} |}
+    \caption{Daftar Karakteristik pengguna}
+    \label{tab:karakterpengguna}\\
+    \hline
+    \multicolumn{1}{|c|}{\textbf{ID}} &
+    \multicolumn{1}{c|}{\textbf{Karakteristik Pengguna}} \\
+    \endfirsthead
+
+    \multicolumn{2}{c}{\small Daftar Karakteristik Pengguna (Lanjutan)}\\
+    
+    \hline
+    \multicolumn{1}{|c|}{\textbf{ID}} &
+    \multicolumn{1}{c|}{\textbf{Karakteristik Pengguna}}\\
+    \hline
+    \endhead
+    
+    \hline
+    \multicolumn{2}{r}{\small \textit{Bersambung ke halaman berikutnya}} \\
+    \hline
+    \endfoot
+    
+    \hline
+    \endlastfoot
+    
+    \hline
+    K01 & Mayoritas pengguna terbiasa untuk melakukan pembelanjaan secara daring melalui aplikasi \textit{e-commerce}.\\
+    \hline
+    K02 & Sebagian besar pengguna lebih sering mengakses menggunakan perangkat seluler karena lebih praktis dan fleksibel.\\
+    \hline
+    K03 & Pengguna cenderung menyukai antarmuka yang rapi, mudah dipahami, dan tidak padat akan elemen visual yang mengganggu.\\
+    \hline
+    K04 & Pencarian produk umumnya dilakukan melalui kolom pencarian dibandingkan menelusuri kategori secara manual.\\
+    \hline
+    K05 & Pengguna mudah kehilangan fokus dengan tampilan halaman yang menampilkan banyak promosi dan informasi secara bersamaan.\\
+    \hline
+    K06 & Pengguna cenderung sering membuka pesan terutama pesan promosi dari toko berupa \textit{broadcast}.\\
+    \hline
+    K07 & Pengguna terbiasa membandingkan harga sesuai alamat pengiriman dan memiliki lebih dari satu alamat.\\
+    \hline
+\end{longtable}
+
+\subsection{Identifikasi Masalah Pengguna}
+Berikut merupakan beberapa isu utama yang mempengaruhi kenyamanan dan efektivitas aplikasi berdasarkan permasalahan pengguna pada aplikasi Lazada.
+\begin{longtable}{|c| p{12cm} |}
+    \caption{Daftar Permasalahan Pengguna}
+    \label{tab:masalahpengguna}\\
+    \hline
+    \multicolumn{1}{|c|}{\textbf{ID}} &
+    \multicolumn{1}{c|}{\textbf{Permasalahan Pengguna}}\\
+    \endfirsthead
+
+    \multicolumn{2}{c}{\small Daftar Permasalahan Pengguna (Lanjutan)}\\
+    
+    \hline
+    \multicolumn{1}{|c|}{\textbf{ID}} &
+    \multicolumn{1}{c|}{\textbf{Permasalahan Pengguna}}\\
+    \hline
+    \endhead
+    
+    \hline
+    \multicolumn{2}{r}{\small \textit{Bersambung ke halaman berikutnya}} \\
+    \hline
+    \endfoot
+    
+    \hline
+    \endlastfoot
+    
+    \hline
+    M01 & Tampilan halaman utama terlalu padat informasi sehingga pengguna kesulitan dalam memusatkan pikiran pada produk yang diinginkan.\\
+    \hline
+    M02 & Pengguna kesulitan untuk mencari fitur \textit{message}.\\
+    \hline
+    M03 & Fitur \textit{message} belum memiliki sistem pengelompokkan antara pesan promosi dan pesan transaksi yang menyebabkan pengguna kesulitan dalam mencari informasi penting.\\
+    \hline
+    M04 & Halaman keranjang memiliki ukuran teks dan ikon yang cukup kecil sehingga pengguna kerap mengalami kesalahan dalam membaca informasi produk.\\
+    \hline
+    M05 & Pengguna membutuhkan waktu dan tahapan tambahan untuk mengetahui harga total barang karena tidak dapat mengubah alamat pengiriman langsung di halaman keranjang.\\
+    \hline
+\end{longtable}
+
+\section{Analisis Kebutuhan Pengguna}
+Analisis kebutuhan dilakukan untuk mengetahui karakteristik sistem yang diperlukan untuk menyelesaikan pemasalahan yang dihadapi oleh pengguna. Berdasarkan analisis sebelumnya, kebutuhan sistem dibagi menjadi tiga bagian yaitu kebutuhan fungsional, kebutuhan non-fungsional, serta \textit{usability} dan \textit{UX goals}.
+
+\subsection{Kebutuhan Fungsional}
+Kebutuhan fungsional menjelaskan layanan yang harus dimiliki oleh sistem untuk memenuhi kebutuhan pengguna. Kebutuhan ini diharapkan dapat meningkatkan efisiensi interaksi pengguna dengan sistem. Berikut merupakan kebutuhan fungsional yang telah diidentifikasi.
+\begin{table}[H]
+    \begin{tabular}{|c| p{12cm} |}
+    \hline
+    \multicolumn{1}{|c|}{\textbf{ID}} &
+    \multicolumn{1}{c|}{\textbf{Kebutuhan Fungsional}} \\
+    \hline
+    F01 & Sistem harus mampu menampilkan halaman utama dengan tata letak yang terstruktur dan berfokus pada produk utama.\\
+    \hline
+    F02 & Sistem harus menampilkan fitur-fitur penting di \textit{navigation bar}.\\
+    \hline
+    F03 & Sistem menyediakan fitur pencarian pesan untuk membantu pengguna mencari pesan yang dibutuhkan.\\
+    \hline
+    F04 & Sistem menyediakan fitur pencarian pesan dan penyaringan jenis pesan.\\
+    \hline
+    F05 & Sistem harus menyajikan halaman keranjang dengan tampilan elemen yang jelas dan tingkat keterbacaan yang baik untuk meningkatkan kenyamanan pengguna.\\
+    \hline
+    F06 & Sistem harus memberikan pilihan untuk mengubah alamat pengiriman di halaman keranjang.\\
+    \hline
+    \end{tabular}
+    \caption{Daftar Kebutuhan Fungsional}
+    \label{tab:kebutuhanfungsional}
+\end{table}
+
+\subsection{Kebutuhan Non-fungsional}
+Kebutuhan non-fungsional menggambarkan karakteristik kualitas sistem yang harus dipenuhi agar pengguna mendapatkan pengalaman yang optimal dalam mengakses aplikasi. Berikut merupakan daftar kebutuhan non-fungsional yang telah diidentifikasi sebagai berikut.
+\begin{longtable}{|c| p{4cm} | p{8cm}|}
+    \caption{Daftar Kebutuhan Non-Fungsional}
+    \label{tab:kebutuhannonfungsional}\\
+    \hline
+    \multicolumn{1}{|c|}{\textbf{ID}} &
+    \multicolumn{1}{c|}{\textbf{Parameter}} &
+    \multicolumn{1}{c|}{\textbf{Kebutuhan Non-Fungsional}} \\
+    \endfirsthead
+
+    \multicolumn{3}{c}{\small Daftar Kebutuhan Non-Fungsional (Lanjutan)}\\
+    
+    \hline
+    \multicolumn{1}{|c|}{\textbf{ID}} &
+    \multicolumn{1}{c|}{\textbf{Parameter}} &
+    \multicolumn{1}{c|}{\textbf{Kebutuhan Non-Fungsional}} \\
+    \hline
+    \endhead
+    
+    \hline
+    \multicolumn{3}{r}{\small \textit{Bersambung ke halaman berikutnya}} \\
+    \hline
+    \endfoot
+    
+    \hline
+    \endlastfoot
+    
+    \hline
+    NF01 & \textit{Usability}, Desain & Desain antarmuka pengguna harus sederhana, mudah dipahami, dan konsisten pada setiap halaman aplikasi.\\
+    \hline
+    NF02 & \textit{Usability, Efficiency} & Informasi penting seperti total biaya harus mudah diakses tanpa banyak langkah tambahan.\\
+    \hline
+    NF03 & \textit{Readability} & Desain visual harus mengutamakan keterbacaan tinggi melalui ukuran teks, kontras warna, dan penataan elemen yang proporsional.\\
+    \hline
+    NF04 & \textit{Usability, Reliability} &Sistem harus memberikan notifikasi yang jelas dan informatif apabila terjadi kesalahan.\\
+    \hline
+\end{longtable}
+
+\subsection{\textit{Usability} dan \textit{UX Goals}}
+Pencapaian \textit{usability} dan \textit{UX goals} pada desain antarmuka yang diusulkan menunjukkan bahwa perubahan yang dilakukan mampu menjawab kebutuhan pengguna secara komprehensif. Dari sisi \textit{usability}, desain baru akan meningkatkan efektivitas navigasi dengan menyederhanakan alur interaksi dan menata ulang elemen visual agar lebih terstruktur. Pengguna dapat menemukan produk, membuka pesan, dan meninjau keranjang dengan langkah yang lebih sedikit dan lebih jelas. Kemudahan pembelajaran juga meningkat karena metafora desain yang digunakan memiliki kedekatan dengan pengalaman nyata sehingga pengguna tidak memerlukan adaptasi dari awal. Selain itu, pengurangan elemen visual yang berlebihan dapat membantu menurunkan penggunaan beban kognitif pengguna.
+
+Dari sisi pengalaman pengguna (UX), tampilan baru akan memberikan rasa nyaman melalui penggunaan tata letak yang seimbang dan warna yang tidak mengganggu fokus pengguna. Pemisahan pesan menjadi dua kategori dapat memberikan pengguna rasa kendali terhadap informasi yang diterima. Selain itu, alur pembelian yang transparan dapat meningkatkan kepuasan pengguna karena prosesnya menjadi lebih jelas dan efisien.
+
+{\small
+\begin{longtable}{|c|p{4.5cm}|p{6cm}|}
+\caption{Pencapaian \textit{Usability} dan \textit{UX Goals} pada Desain Antarmuka}
+\label{tab:pencapaian-usability}\\
+\hline
+\multicolumn{1}{|c|}{\textbf{Kategori}} &
+\multicolumn{1}{c|}{\textbf{Tujuan}} &
+\multicolumn{1}{c|}{\textbf{Capaian Desain}} \\ 
+\hline
+\endfirsthead
+
+\multicolumn{3}{c}{\small Pencapaian  \textit{Usability} dan \textit{UX Goals} pada Desain Antarmuka (Lanjutan)}\\
+
+\hline
+\multicolumn{1}{|c|}{\textbf{Kategori}} &
+\multicolumn{1}{c|}{\textbf{Tujuan}} &
+\multicolumn{1}{c|}{\textbf{Capaian Desain}}\\
+\hline
+\endhead
+
+\hline
+\multicolumn{3}{r}{\small \textit{Bersambung ke halaman berikutnya}} \\
+\hline
+\endfoot
+
+\hline
+\endlastfoot
+
+\multirow{8}{2cm}{\centering\textbf{\textit{Usability}}}
+& Efektif dalam navigasi
+& Struktur halaman lebih sederhana dengan jalur interaksi vertikal yang jelas \\ \cline{2-3}
+& Efisiensi interaksi
+& Jumlah langkah berkurang dari 4 menjadi 2 dalam pencarian produk \\ \cline{2-3}
+& Kemudahan dipelajari
+& Metafora desain yang familiar memudahkan adaptasi pengguna \\ \cline{2-3}
+& Pengurangan beban kognitif
+& Informasi ditampilkan secara hierarkis dan tidak berlebihan \\ \cline{2-3}
+& Error prevention
+& Konfirmasi tindakan dan keterbacaan elemen meningkat \\
+\hline
+
+\multirow{8}{2cm}{\centering\textbf{\textit{UX Goals}}}
+& Rasa nyaman
+& Warna lembut dan tata letak seimbang meningkatkan kenyamanan visual \\ \cline{2-3}
+& \textit{Sense of control}
+& Pemisahan pesan memberi kontrol penuh atas interaksi \\ \cline{2-3}
+& Kepuasan pengguna
+& Alur belanja menjadi lebih cepat dan jelas \\ \cline{2-3}
+& Kepercayaan pengguna
+& Informasi harga dan produk lebih mudah diverifikasi \\
+\hline
+\end{longtable}
+}
